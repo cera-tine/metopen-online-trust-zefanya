@@ -1,0 +1,16 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.tmp
+~$*
+
+# AMOS lock (runtime)
+*.AmosLock
+
+# Temp helper scripts
+_tmp.docx
+
+# AMOS temp
+*.AmosP
+*.AmosP*
+

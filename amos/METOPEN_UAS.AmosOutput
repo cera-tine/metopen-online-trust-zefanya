@@ -1,0 +1,1724 @@
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html" charset="utf-8" />
+    <title>METOPEN_UAS.amw</title>
+    <link rel="stylesheet" type="text/css" href="C:\Users\Hype GLK\AppData\Local\AmosDevelopment\Amos\23\AmosOutput.css" />
+  </head>
+  <body>
+    <div nodecaption="METOPEN_UAS.amw" datetime1="2026-12-9-5-25-7-17" datetime2="2026-12-9-5-25-7-17" datetime3="2026-12-9-5-25-7-17" dataset="data set name" filename="file name" appname="C:\Users\Hype GLK\METOPEN_UAS.amw" caption="C:\Users\Hype GLK\METOPEN_UAS.amw" helpfile="AmosReference" date="Wednesday, 09 December 2026" time="12:25:08" ntype="top" version="8" language="English" samplenumber="3,14" decimals="3">
+      <h4>C:\Users\Hype GLK\METOPEN_UAS.amw</h4>
+      <div ntype="globalsummary" nodecaption="Analysis Summary" caption="Analysis Summary">
+        <div>
+          <h5>Analysis Summary</h5>
+        </div>
+        <div nodecaption="Date and Time" caption="Date and Time">
+          <div>
+            <h5>Date and Time</h5>
+          </div>
+          <div>Date: Wednesday, 09 December 2026</div>
+          <div>Time: 12:25:08</div>
+        </div>
+        <div nodecaption="Title" caption="Title">
+          <div>
+            <h5 h="348">Title</h5>
+          </div>
+          <div>Metopen_uas: Wednesday, 09 December 2026   12:25</div>
+        </div>
+      </div>
+      <div ntype="groups" nodecaption="Groups" caption="Groups">
+        <div>
+          <h5>Groups</h5>
+        </div>
+        <div ntype="group" nodecaption="Group number 1" caption="Group number 1">
+          <div>
+            <h5>Group number 1 (Group number 1)</h5>
+          </div>
+          <div ntype="groupnotes" nodecaption="Notes for Group" caption="Notes for Group">
+            <div>
+              <h5 h="860">Notes for Group (Group number 1)</h5>
+            </div>
+            <div h="610">The model is recursive.</div>
+            <div>Sample size = 200</div>
+          </div>
+          <div ntype="variablesummary" nodecaption="Variable Summary" caption="Variable Summary">
+            <div>
+              <h5>Variable Summary (Group number 1)</h5>
+            </div>
+            <div nodecaption="Variable list" caption="Your model contains the following variables">
+              <div>
+                <h5 h="763">Your model contains the following variables (Group number 1)</h5>
+              </div>
+              <div style="margin-top: 10pt">Observed, endogenous variables</div>
+              <div vname="otr1" style="margin-top: 10pt; margin-left: .5in">otr1</div>
+              <div vname="otr2" style="margin-left: .5in">otr2</div>
+              <div vname="otr3" style="margin-left: .5in">otr3</div>
+              <div vname="otr4" style="margin-left: .5in">otr4</div>
+              <div vname="otr5" style="margin-left: .5in">otr5</div>
+              <div vname="esdq1" style="margin-left: .5in">esdq1</div>
+              <div vname="esdq2" style="margin-left: .5in">esdq2</div>
+              <div vname="esdq3" style="margin-left: .5in">esdq3</div>
+              <div vname="esdq4" style="margin-left: .5in">esdq4</div>
+              <div vname="pint1" style="margin-left: .5in">pint1</div>
+              <div vname="pint2" style="margin-left: .5in">pint2</div>
+              <div vname="pint3" style="margin-left: .5in">pint3</div>
+              <div vname="pint4" style="margin-left: .5in">pint4</div>
+              <div vname="pint5" style="margin-left: .5in">pint5</div>
+              <div vname="bimg1" style="margin-left: .5in">bimg1</div>
+              <div vname="bimg2" style="margin-left: .5in">bimg2</div>
+              <div vname="bimg3" style="margin-left: .5in">bimg3</div>
+              <div vname="bimg4" style="margin-left: .5in">bimg4</div>
+              <div vname="psr1" style="margin-left: .5in">psr1</div>
+              <div vname="psr2" style="margin-left: .5in">psr2</div>
+              <div vname="psr3" style="margin-left: .5in">psr3</div>
+              <div vname="psr4" style="margin-left: .5in">psr4</div>
+              <div vname="bimg5" style="margin-left: .5in">bimg5</div>
+              <div vname="psr5" style="margin-left: .5in">psr5</div>
+              <div vname="esdq5" style="margin-left: .5in">esdq5</div>
+              <div vname="csat1" style="margin-left: .5in">csat1</div>
+              <div vname="csat2" style="margin-left: .5in">csat2</div>
+              <div vname="csat3" style="margin-left: .5in">csat3</div>
+              <div vname="csat4" style="margin-left: .5in">csat4</div>
+              <div vname="csat5" style="margin-left: .5in">csat5</div>
+              <div style="margin-top: 10pt">Unobserved, endogenous variables</div>
+              <div vname="PINT" style="margin-top: 10pt; margin-left: .5in">PINT</div>
+              <div vname="BIMG" style="margin-left: .5in">BIMG</div>
+              <div vname="CSAT" style="margin-left: .5in">CSAT</div>
+              <div style="margin-top: 10pt">Unobserved, exogenous variables</div>
+              <div vname="OTR" style="margin-top: 10pt; margin-left: .5in">OTR</div>
+              <div vname="e1" style="margin-left: .5in">e1</div>
+              <div vname="e2" style="margin-left: .5in">e2</div>
+              <div vname="e3" style="margin-left: .5in">e3</div>
+              <div vname="e4" style="margin-left: .5in">e4</div>
+              <div vname="e5" style="margin-left: .5in">e5</div>
+              <div vname="ESDQ" style="margin-left: .5in">ESDQ</div>
+              <div vname="e6" style="margin-left: .5in">e6</div>
+              <div vname="e7" style="margin-left: .5in">e7</div>
+              <div vname="e8" style="margin-left: .5in">e8</div>
+              <div vname="e9" style="margin-left: .5in">e9</div>
+              <div vname="e10" style="margin-left: .5in">e10</div>
+              <div vname="e11" style="margin-left: .5in">e11</div>
+              <div vname="e12" style="margin-left: .5in">e12</div>
+              <div vname="e13" style="margin-left: .5in">e13</div>
+              <div vname="e14" style="margin-left: .5in">e14</div>
+              <div vname="e15" style="margin-left: .5in">e15</div>
+              <div vname="e16" style="margin-left: .5in">e16</div>
+              <div vname="e17" style="margin-left: .5in">e17</div>
+              <div vname="e18" style="margin-left: .5in">e18</div>
+              <div vname="PSR" style="margin-left: .5in">PSR</div>
+              <div vname="e19" style="margin-left: .5in">e19</div>
+              <div vname="e20" style="margin-left: .5in">e20</div>
+              <div vname="e21" style="margin-left: .5in">e21</div>
+              <div vname="e22" style="margin-left: .5in">e22</div>
+              <div vname="e23" style="margin-left: .5in">e23</div>
+              <div vname="e24" style="margin-left: .5in">e24</div>
+              <div vname="e25" style="margin-left: .5in">e25</div>
+              <div vname="e26" style="margin-left: .5in">e26</div>
+              <div vname="e27" style="margin-left: .5in">e27</div>
+              <div vname="e28" style="margin-left: .5in">e28</div>
+              <div vname="e29" style="margin-left: .5in">e29</div>
+              <div vname="e30" style="margin-left: .5in">e30</div>
+              <div vname="z1" style="margin-left: .5in">z1</div>
+              <div vname="z2" style="margin-left: .5in">z2</div>
+              <div vname="z3" style="margin-left: .5in">z3</div>
+            </div>
+            <div nodecaption="Variable counts">
+              <h5>Variable counts (Group number 1)</h5>
+              <table class="PLAINTABLE">
+                <colgroup>
+                  <col />
+                  <col />
+                </colgroup>
+                <tbody>
+                  <tr align="right" RowID="">
+                    <td align="left">Number of variables in your model:</td>
+                    <td>69</td>
+                  </tr>
+                  <tr align="right" RowID="">
+                    <td align="left">Number of observed variables:</td>
+                    <td>30</td>
+                  </tr>
+                  <tr align="right" RowID="">
+                    <td align="left">Number of unobserved variables:</td>
+                    <td>39</td>
+                  </tr>
+                  <tr align="right" RowID="">
+                    <td align="left">Number of exogenous variables:</td>
+                    <td>36</td>
+                  </tr>
+                  <tr align="right" RowID="">
+                    <td align="left">Number of endogenous variables:</td>
+                    <td>33</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div nodecaption="Parameter Summary" ntype="parametersummary">
+            <h5 h="753">Parameter Summary (Group number 1)</h5>
+            <table>
+              <colgroup>
+                <col />
+                <col />
+                <col />
+                <col />
+                <col />
+                <col />
+                <col />
+              </colgroup>
+              <thead>
+                <tr align="right" RowID="">
+                  <td class="B1" />
+                  <td class="B2">Weights</td>
+                  <td class="B2">Covariances</td>
+                  <td class="B2">Variances</td>
+                  <td class="B2">Means</td>
+                  <td class="B2">Intercepts</td>
+                  <td class="B2">Total</td>
+                </tr>
+              </thead>
+              <tbody>
+                <tr align="right" RowID="">
+                  <td class="B3">Fixed</td>
+                  <td>39</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>39</td>
+                </tr>
+                <tr align="right" RowID="">
+                  <td class="B3">Labeled</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>0</td>
+                </tr>
+                <tr align="right" RowID="">
+                  <td class="B3">Unlabeled</td>
+                  <td>32</td>
+                  <td>3</td>
+                  <td>36</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>71</td>
+                </tr>
+                <tr align="right" RowID="">
+                  <td class="B3">Total</td>
+                  <td>71</td>
+                  <td>3</td>
+                  <td>36</td>
+                  <td>0</td>
+                  <td>0</td>
+                  <td>110</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+      <div ntype="models" nodecaption="Models" caption="Models">
+        <div>
+          <h5>Models</h5>
+        </div>
+        <div ntype="model" nodecaption="Default model" caption="Default model">
+          <div>
+            <h5>Default model (Default model)</h5>
+          </div>
+          <div ntype="modelnotes" nodecaption="Notes for Model" caption="Notes for Model">
+            <div>
+              <h5 h="879">Notes for Model (Default model)</h5>
+            </div>
+            <div nodecaption="Computation of degrees of freedom">
+              <h5 h="690">Computation of degrees of freedom (Default model)</h5>
+              <table class="PLAINTABLE">
+                <colgroup>
+                  <col />
+                  <col />
+                </colgroup>
+                <tbody>
+                  <tr align="right" RowID="">
+                    <td>Number of distinct sample moments:</td>
+                    <td>465</td>
+                  </tr>
+                  <tr align="right" RowID="">
+                    <td>Number of distinct parameters to be estimated:</td>
+                    <td>71</td>
+                  </tr>
+                  <tr align="right" RowID="">
+                    <td>Degrees of freedom (465 - 71):</td>
+                    <td>394</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div ntype="result" nodecaption="Result" caption="Result">
+              <div>
+                <h5>Result (Default model)</h5>
+              </div>
+              <div h="818">Minimum was achieved</div>
+              <div> <span>Chi-square = <span h="-1" x="448,16362496008">448,164</span></span></div>
+              <div>Degrees of freedom = 394</div>
+              <div h="798"> <span h="-1">Probability level = <span h="-1" x="0,0306690914639097">,031</span></span></div>
+            </div>
+          </div>
+          <div ntype="group" nodecaption="Group number 1" caption="Group number 1">
+            <div>
+              <h5>Group number 1 (Group number 1 -  Default model)</h5>
+            </div>
+            <div ntype="estimates" nodecaption="Estimates" caption="Estimates">
+              <div>
+                <h5>Estimates (Group number 1 -  Default model)</h5>
+              </div>
+              <div ntype="scalars" nodecaption="Scalars" caption="Scalar Estimates">
+                <div>
+                  <h5>Scalar Estimates (Group number 1 -  Default model)</h5>
+                </div>
+                <h5 h="806">Maximum Likelihood Estimates</h5>
+                <div nodecaption="Regression Weights:">
+                  <h5 h="569">Regression Weights: (Group number 1 -  Default model)</h5>
+                  <table>
+                    <colgroup>
+                      <col />
+                      <col />
+                      <col />
+                      <col />
+                      <col />
+                      <col />
+                      <col />
+                      <col />
+                    </colgroup>
+                    <thead>
+                      <tr align="right" RowID="">
+                        <td class="B2" />
+                        <td class="B2" />
+                        <td class="B1" />
+                        <td class="B2" colhelp="9000">Estimate</td>
+                        <td class="B2" colhelp="9001">S.E.</td>
+                        <td class="B2" colhelp="9002">C.R.</td>
+                        <td class="B2" colhelp="9003">P</td>
+                        <td align="left" class="B2">Label</td>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="CSAT" class="nopad">CSAT</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="OTR" class="B3">OTR</td>
+                        <td x="0,456650185713244">,457</td>
+                        <td x="0,0858003828985506">,086</td>
+                        <td x="5,32223948526177">5,322</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="CSAT" class="nopad">CSAT</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="ESDQ" class="B3">ESDQ</td>
+                        <td nowrap="" x="-0,0983791746476673">-,098</td>
+                        <td x="0,0965468970062787">,097</td>
+                        <td nowrap="" x="-1,01897811010197">-1,019</td>
+                        <td x="0,308213358821082">,308</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="CSAT" class="nopad">CSAT</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="PSR" class="B3">PSR</td>
+                        <td x="0,220715842396626">,221</td>
+                        <td x="0,0743549711613928">,074</td>
+                        <td x="2,96840734316939">2,968</td>
+                        <td x="0,00299347337716493">,003</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="BIMG" class="nopad">BIMG</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="OTR" class="B3">OTR</td>
+                        <td x="0,210430166080248">,210</td>
+                        <td x="0,0766367810224143">,077</td>
+                        <td x="2,74581164909187">2,746</td>
+                        <td x="0,00603614068119018">,006</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="BIMG" class="nopad">BIMG</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="CSAT" class="B3">CSAT</td>
+                        <td x="0,432207180745823">,432</td>
+                        <td x="0,076867123218803">,077</td>
+                        <td x="5,62278335193502">5,623</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="PINT" class="nopad">PINT</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="CSAT" class="B3">CSAT</td>
+                        <td x="0,354416220305288">,354</td>
+                        <td x="0,0830044588534652">,083</td>
+                        <td x="4,26984556252537">4,270</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="PINT" class="nopad">PINT</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="PSR" class="B3">PSR</td>
+                        <td x="0,00513017107680055">,005</td>
+                        <td x="0,0679931423208675">,068</td>
+                        <td x="0,0754513014355284">,075</td>
+                        <td x="0,93985564285587">,940</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="PINT" class="nopad">PINT</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="BIMG" class="B3">BIMG</td>
+                        <td x="0,44006640919575">,440</td>
+                        <td x="0,08700889694066">,087</td>
+                        <td x="5,05771736763742">5,058</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="otr1" class="nopad">otr1</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="OTR" class="B3">OTR</td>
+                        <td x="1">1,000</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="otr2" class="nopad">otr2</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="OTR" class="B3">OTR</td>
+                        <td x="0,816336870114862">,816</td>
+                        <td x="0,0584727829695878">,058</td>
+                        <td x="13,9609717317448">13,961</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="otr3" class="nopad">otr3</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="OTR" class="B3">OTR</td>
+                        <td x="0,950599996931755">,951</td>
+                        <td x="0,0630635667428531">,063</td>
+                        <td x="15,0736795590377">15,074</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="otr4" class="nopad">otr4</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="OTR" class="B3">OTR</td>
+                        <td x="0,963290239800673">,963</td>
+                        <td x="0,0583560457719403">,058</td>
+                        <td x="16,5071198203744">16,507</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="otr5" class="nopad">otr5</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="OTR" class="B3">OTR</td>
+                        <td x="0,916475826747371">,916</td>
+                        <td x="0,0624807936445906">,062</td>
+                        <td x="14,6681207662079">14,668</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="esdq1" class="nopad">esdq1</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="ESDQ" class="B3">ESDQ</td>
+                        <td x="1">1,000</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="esdq2" class="nopad">esdq2</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="ESDQ" class="B3">ESDQ</td>
+                        <td x="1,11071571086006">1,111</td>
+                        <td x="0,0948070750958925">,095</td>
+                        <td x="11,7155361004084">11,716</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="esdq3" class="nopad">esdq3</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="ESDQ" class="B3">ESDQ</td>
+                        <td x="1,15694180611987">1,157</td>
+                        <td x="0,105988053210391">,106</td>
+                        <td x="10,915775609382">10,916</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="esdq4" class="nopad">esdq4</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="ESDQ" class="B3">ESDQ</td>
+                        <td x="1,0749893814291">1,075</td>
+                        <td x="0,0910847060984679">,091</td>
+                        <td x="11,8020843177226">11,802</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="pint1" class="nopad">pint1</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="PINT" class="B3">PINT</td>
+                        <td x="1">1,000</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="pint2" class="nopad">pint2</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="PINT" class="B3">PINT</td>
+                        <td x="0,906497871623997">,906</td>
+                        <td x="0,0605855588887485">,061</td>
+                        <td x="14,9622762957188">14,962</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="pint3" class="nopad">pint3</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="PINT" class="B3">PINT</td>
+                        <td x="1,01999657030135">1,020</td>
+                        <td x="0,0681348314906126">,068</td>
+                        <td x="14,9702662791773">14,970</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="pint4" class="nopad">pint4</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="PINT" class="B3">PINT</td>
+                        <td x="0,895653816684158">,896</td>
+                        <td x="0,0598876825187421">,060</td>
+                        <td x="14,9555597915124">14,956</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="pint5" class="nopad">pint5</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="PINT" class="B3">PINT</td>
+                        <td x="0,779840839612655">,780</td>
+                        <td x="0,0543288966728455">,054</td>
+                        <td x="14,3540709893053">14,354</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="bimg1" class="nopad">bimg1</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="BIMG" class="B3">BIMG</td>
+                        <td x="1">1,000</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="bimg2" class="nopad">bimg2</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="BIMG" class="B3">BIMG</td>
+                        <td x="0,990017109750949">,990</td>
+                        <td x="0,0780198275106057">,078</td>
+                        <td x="12,6893014422054">12,689</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="bimg3" class="nopad">bimg3</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="BIMG" class="B3">BIMG</td>
+                        <td x="1,1104946355801">1,110</td>
+                        <td x="0,0806964623022673">,081</td>
+                        <td x="13,7613794198373">13,761</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="bimg4" class="nopad">bimg4</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="BIMG" class="B3">BIMG</td>
+                        <td x="0,839604161862051">,840</td>
+                        <td x="0,0666347235403321">,067</td>
+                        <td x="12,6000997265917">12,600</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="psr1" class="nopad">psr1</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="PSR" class="B3">PSR</td>
+                        <td x="1">1,000</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="psr2" class="nopad">psr2</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="PSR" class="B3">PSR</td>
+                        <td x="1,01959541537918">1,020</td>
+                        <td x="0,0640432388865786">,064</td>
+                        <td x="15,920422406882">15,920</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="psr3" class="nopad">psr3</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="PSR" class="B3">PSR</td>
+                        <td x="0,835659783002196">,836</td>
+                        <td x="0,0545391335310934">,055</td>
+                        <td x="15,3222049727977">15,322</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="psr4" class="nopad">psr4</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="PSR" class="B3">PSR</td>
+                        <td x="0,919715204665349">,920</td>
+                        <td x="0,0664702722043486">,066</td>
+                        <td x="13,836489217885">13,836</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="bimg5" class="nopad">bimg5</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="BIMG" class="B3">BIMG</td>
+                        <td x="0,921564676190078">,922</td>
+                        <td x="0,0741484360090269">,074</td>
+                        <td x="12,4286461831492">12,429</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="psr5" class="nopad">psr5</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="PSR" class="B3">PSR</td>
+                        <td x="0,807245253008184">,807</td>
+                        <td x="0,0622605114351794">,062</td>
+                        <td x="12,9656058776296">12,966</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="esdq5" class="nopad">esdq5</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="ESDQ" class="B3">ESDQ</td>
+                        <td x="0,925365882106051">,925</td>
+                        <td x="0,0855126228206569">,086</td>
+                        <td x="10,8213951529331">10,821</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="csat1" class="nopad">csat1</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="CSAT" class="B3">CSAT</td>
+                        <td x="1">1,000</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="csat2" class="nopad">csat2</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="CSAT" class="B3">CSAT</td>
+                        <td x="0,854625284776229">,855</td>
+                        <td x="0,0589470146726683">,059</td>
+                        <td x="14,4981945145475">14,498</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="csat3" class="nopad">csat3</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="CSAT" class="B3">CSAT</td>
+                        <td x="0,999010119219873">,999</td>
+                        <td x="0,0642751490513989">,064</td>
+                        <td x="15,5427118250787">15,543</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="csat4" class="nopad">csat4</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="CSAT" class="B3">CSAT</td>
+                        <td x="1,02636811771203">1,026</td>
+                        <td x="0,0709023524178657">,071</td>
+                        <td x="14,4757978079922">14,476</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="csat5" class="nopad">csat5</td>
+                        <td align="left" class="nopad" nowrap="">&lt;---</td>
+                        <td align="left" vname="CSAT" class="B3">CSAT</td>
+                        <td x="0,895091861937377">,895</td>
+                        <td x="0,0629777677434549">,063</td>
+                        <td x="14,2128229375104">14,213</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div nodecaption="Covariances:">
+                  <h5 h="573">Covariances: (Group number 1 -  Default model)</h5>
+                  <table>
+                    <colgroup>
+                      <col />
+                      <col />
+                      <col />
+                      <col />
+                      <col />
+                      <col />
+                      <col />
+                      <col />
+                    </colgroup>
+                    <thead>
+                      <tr align="right" RowID="">
+                        <td class="B2" />
+                        <td class="B2" />
+                        <td class="B1" />
+                        <td class="B2" colhelp="9040">Estimate</td>
+                        <td class="B2" colhelp="9041">S.E.</td>
+                        <td class="B2" colhelp="9042">C.R.</td>
+                        <td class="B2" colhelp="9043">P</td>
+                        <td align="left" class="B2">Label</td>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="OTR" class="nopad">OTR</td>
+                        <td align="left" class="nopad" nowrap="">&lt;--&gt;</td>
+                        <td align="left" vname="ESDQ" class="B3">ESDQ</td>
+                        <td x="0,486299071523533">,486</td>
+                        <td x="0,111681334476281">,112</td>
+                        <td x="4,35434509986819">4,354</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="OTR" class="nopad">OTR</td>
+                        <td align="left" class="nopad" nowrap="">&lt;--&gt;</td>
+                        <td align="left" vname="PSR" class="B3">PSR</td>
+                        <td x="0,488353705936352">,488</td>
+                        <td x="0,131266898776978">,131</td>
+                        <td x="3,72031114078548">3,720</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="ESDQ" class="nopad">ESDQ</td>
+                        <td align="left" class="nopad" nowrap="">&lt;--&gt;</td>
+                        <td align="left" vname="PSR" class="B3">PSR</td>
+                        <td x="0,237758852558182">,238</td>
+                        <td x="0,107500698841053">,108</td>
+                        <td x="2,21169587845866">2,212</td>
+                        <td x="0,0269876854821459">,027</td>
+                        <td align="left" />
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div nodecaption="Variances:">
+                  <h5 h="575">Variances: (Group number 1 -  Default model)</h5>
+                  <table>
+                    <colgroup>
+                      <col />
+                      <col />
+                      <col />
+                      <col />
+                      <col />
+                      <col />
+                      <col />
+                      <col />
+                    </colgroup>
+                    <thead>
+                      <tr align="right" RowID="">
+                        <td class="B2" />
+                        <td class="B2" />
+                        <td class="B1" />
+                        <td class="B2" colhelp="9060">Estimate</td>
+                        <td class="B2" colhelp="9061">S.E.</td>
+                        <td class="B2" colhelp="9062">C.R.</td>
+                        <td class="B2" colhelp="9063">P</td>
+                        <td align="left" class="B2">Label</td>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="OTR" class="nopad">OTR</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="1,55408829321595">1,554</td>
+                        <td x="0,200143813226401">,200</td>
+                        <td x="7,76485801965802">7,765</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="ESDQ" class="nopad">ESDQ</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="1,07194723134981">1,072</td>
+                        <td x="0,177300887753584">,177</td>
+                        <td x="6,04592139910556">6,046</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="PSR" class="nopad">PSR</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="1,67939160848003">1,679</td>
+                        <td x="0,219465859843218">,219</td>
+                        <td x="7,65217701595934">7,652</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="z1" class="nopad">z1</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="1,29568702985224">1,296</td>
+                        <td x="0,187233919620507">,187</td>
+                        <td x="6,92015118029036">6,920</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="z2" class="nopad">z2</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="1,04030407034717">1,040</td>
+                        <td x="0,163187841568257">,163</td>
+                        <td x="6,37488712608556">6,375</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="z3" class="nopad">z3</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="1,04062942743">1,041</td>
+                        <td x="0,151401176984164">,151</td>
+                        <td x="6,87332455505838">6,873</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="e1" class="nopad">e1</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="0,443411706748723">,443</td>
+                        <td x="0,0625221534847414">,063</td>
+                        <td x="7,09207348171299">7,092</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="e2" class="nopad">e2</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="0,641321414782673">,641</td>
+                        <td x="0,0740252932564305">,074</td>
+                        <td x="8,66354439908905">8,664</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="e3" class="nopad">e3</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="0,677638104287312">,678</td>
+                        <td x="0,0818133428983139">,082</td>
+                        <td x="8,28273335719274">8,283</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="e4" class="nopad">e4</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="0,493692824427801">,494</td>
+                        <td x="0,0652068366600225">,065</td>
+                        <td x="7,57118194525878">7,571</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="e5" class="nopad">e5</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="0,690452819704908">,690</td>
+                        <td x="0,0818602106890222">,082</td>
+                        <td x="8,43453509212016">8,435</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="e6" class="nopad">e6</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="0,800827768224844">,801</td>
+                        <td x="0,0952756755043669">,095</td>
+                        <td x="8,40537486599231">8,405</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="e7" class="nopad">e7</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="0,626925049179494">,627</td>
+                        <td x="0,0838287721051931">,084</td>
+                        <td x="7,47863810283172">7,479</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="e8" class="nopad">e8</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="0,976783256225515">,977</td>
+                        <td x="0,118413558298227">,118</td>
+                        <td x="8,24891397795402">8,249</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="e9" class="nopad">e9</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="0,561655335646822">,562</td>
+                        <td x="0,0762649557750449">,076</td>
+                        <td x="7,36452712702686">7,365</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="e10" class="nopad">e10</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="0,710096765261202">,710</td>
+                        <td x="0,0899650267947517">,090</td>
+                        <td x="7,89303122069017">7,893</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="e11" class="nopad">e11</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="0,618285128230926">,618</td>
+                        <td x="0,0771723203993966">,077</td>
+                        <td x="8,01174728232948">8,012</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="e12" class="nopad">e12</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="0,781051483359339">,781</td>
+                        <td x="0,0975427162085209">,098</td>
+                        <td x="8,00727633716551">8,007</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="e13" class="nopad">e13</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="0,604717958720773">,605</td>
+                        <td x="0,0754436187425577">,075</td>
+                        <td x="8,01549513132847">8,015</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="e14" class="nopad">e14</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="0,540103127887472">,540</td>
+                        <td x="0,0649449471364688">,065</td>
+                        <td x="8,3163225424228">8,316</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="e15" class="nopad">e15</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="0,885891155829335">,886</td>
+                        <td x="0,10656338278077">,107</td>
+                        <td x="8,31327922136117">8,313</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="e16" class="nopad">e16</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="0,810099179778554">,810</td>
+                        <td x="0,0988951004684649">,099</td>
+                        <td x="8,19149963892169">8,191</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="e17" class="nopad">e17</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="0,674363678392799">,674</td>
+                        <td x="0,0927661517802515">,093</td>
+                        <td x="7,26950148789465">7,270</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="e18" class="nopad">e18</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="0,600945049035942">,601</td>
+                        <td x="0,0728695331862257">,073</td>
+                        <td x="8,24686288987421">8,247</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="e19" class="nopad">e19</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="0,5090083914931">,509</td>
+                        <td x="0,0723981354872734">,072</td>
+                        <td x="7,03068370569538">7,031</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="e20" class="nopad">e20</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="0,632121785891295">,632</td>
+                        <td x="0,084165254396868">,084</td>
+                        <td x="7,51048387391102">7,510</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="e21" class="nopad">e21</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="0,496335037857414">,496</td>
+                        <td x="0,0630306764855777">,063</td>
+                        <td x="7,87449961719803">7,874</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="e22" class="nopad">e22</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="0,859217846877765">,859</td>
+                        <td x="0,100858683414706">,101</td>
+                        <td x="8,5190269968613">8,519</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="e23" class="nopad">e23</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="0,767605782082498">,768</td>
+                        <td x="0,0919630626929401">,092</td>
+                        <td x="8,34689232399202">8,347</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="e24" class="nopad">e24</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="0,80923302572847">,809</td>
+                        <td x="0,0920712331130994">,092</td>
+                        <td x="8,78920590467617">8,789</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="e25" class="nopad">e25</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="0,649589425181363">,650</td>
+                        <td x="0,0781131318669115">,078</td>
+                        <td x="8,3160079445813">8,316</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="e26" class="nopad">e26</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="0,76122959705562">,761</td>
+                        <td x="0,0924958228502498">,092</td>
+                        <td x="8,22988080540725">8,230</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="e27" class="nopad">e27</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="0,534149496788708">,534</td>
+                        <td x="0,0654821525630042">,065</td>
+                        <td x="8,15717681661079">8,157</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="e28" class="nopad">e28</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="0,52208007064704">,522</td>
+                        <td x="0,0703184602849176">,070</td>
+                        <td x="7,42450941803428">7,425</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="e29" class="nopad">e29</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="0,775559068925364">,776</td>
+                        <td x="0,0949336524643815">,095</td>
+                        <td x="8,16948520142895">8,169</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                      <tr align="right" RowID="">
+                        <td align="left" vname="e30" class="nopad">e30</td>
+                        <td />
+                        <td class="B3" />
+                        <td x="0,637189578126577">,637</td>
+                        <td x="0,0767142667935003">,077</td>
+                        <td x="8,30601144688988">8,306</td>
+                        <td>***</td>
+                        <td align="left" />
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div nodecaption="Minimization History" ntype="minimizationhistory">
+            <h5 h="501">Minimization History (Default model)</h5>
+            <table>
+              <colgroup>
+                <col />
+                <col />
+                <col />
+                <col />
+                <col />
+                <col />
+                <col />
+                <col />
+                <col />
+              </colgroup>
+              <thead>
+                <tr align="right" RowID="">
+                  <td class="B1">Iteration</td>
+                  <td class="B2" />
+                  <td class="B2">Negative<br>eigenvalues</br></td>
+                  <td class="B2">Condition #</td>
+                  <td class="B2">Smallest<br>eigenvalue</br></td>
+                  <td class="B2">Diameter</td>
+                  <td class="B2">F</td>
+                  <td class="B2">NTries</td>
+                  <td class="B2">Ratio</td>
+                </tr>
+              </thead>
+              <tbody>
+                <tr align="right" RowID="">
+                  <td class="B3">0</td>
+                  <td align="left">e</td>
+                  <td>12</td>
+                  <td />
+                  <td nowrap="" x="-0,913961165298416">-,914</td>
+                  <td x="9999">9999,000</td>
+                  <td x="4474,39395818267">4474,394</td>
+                  <td>0</td>
+                  <td x="9999">9999,000</td>
+                </tr>
+                <tr align="right" RowID="">
+                  <td class="B3">1</td>
+                  <td align="left">e*</td>
+                  <td>16</td>
+                  <td />
+                  <td nowrap="" x="-0,13702655450299">-,137</td>
+                  <td x="6,26365516272599">6,264</td>
+                  <td x="2020,16485778463">2020,165</td>
+                  <td>20</td>
+                  <td x="0,208838295826083">,209</td>
+                </tr>
+                <tr align="right" RowID="">
+                  <td class="B3">2</td>
+                  <td align="left">e</td>
+                  <td>5</td>
+                  <td />
+                  <td nowrap="" x="-0,132793920214411">-,133</td>
+                  <td x="1,35192404023263">1,352</td>
+                  <td x="1143,56842723111">1143,568</td>
+                  <td>6</td>
+                  <td x="0,883965814061808">,884</td>
+                </tr>
+                <tr align="right" RowID="">
+                  <td class="B3">3</td>
+                  <td align="left">e</td>
+                  <td>1</td>
+                  <td />
+                  <td nowrap="" x="-0,064205483870033">-,064</td>
+                  <td x="1,94032811600116">1,940</td>
+                  <td x="624,846712342415">624,847</td>
+                  <td>6</td>
+                  <td x="0,66895490239118">,669</td>
+                </tr>
+                <tr align="right" RowID="">
+                  <td class="B3">4</td>
+                  <td align="left">e</td>
+                  <td>0</td>
+                  <td x="159,885588978184">159,886</td>
+                  <td />
+                  <td x="0,690542325592402">,691</td>
+                  <td x="489,590588290183">489,591</td>
+                  <td>5</td>
+                  <td x="0,969449912156616">,969</td>
+                </tr>
+                <tr align="right" RowID="">
+                  <td class="B3">5</td>
+                  <td align="left">e</td>
+                  <td>0</td>
+                  <td x="28,7437384040225">28,744</td>
+                  <td />
+                  <td x="0,673705956745474">,674</td>
+                  <td x="462,933905161906">462,934</td>
+                  <td>2</td>
+                  <td x="0">,000</td>
+                </tr>
+                <tr align="right" RowID="">
+                  <td class="B3">6</td>
+                  <td align="left">e</td>
+                  <td>0</td>
+                  <td x="31,6793824626027">31,679</td>
+                  <td />
+                  <td x="0,204161385981651">,204</td>
+                  <td x="449,294940865842">449,295</td>
+                  <td>1</td>
+                  <td x="1,14336796624511">1,143</td>
+                </tr>
+                <tr align="right" RowID="">
+                  <td class="B3">7</td>
+                  <td align="left">e</td>
+                  <td>0</td>
+                  <td x="34,7552338009551">34,755</td>
+                  <td />
+                  <td x="0,0520173757547811">,052</td>
+                  <td x="448,183558817851">448,184</td>
+                  <td>1</td>
+                  <td x="1,07993843624159">1,080</td>
+                </tr>
+                <tr align="right" RowID="">
+                  <td class="B3">8</td>
+                  <td align="left">e</td>
+                  <td>0</td>
+                  <td x="35,1691687925299">35,169</td>
+                  <td />
+                  <td x="0,00617107143434945">,006</td>
+                  <td x="448,163635540094">448,164</td>
+                  <td>1</td>
+                  <td x="1,01498616728503">1,015</td>
+                </tr>
+                <tr align="right" RowID="">
+                  <td class="B3">9</td>
+                  <td align="left">e</td>
+                  <td>0</td>
+                  <td x="35,1336133572439">35,134</td>
+                  <td />
+                  <td x="0,000136738379563097">,000</td>
+                  <td x="448,16362496008">448,164</td>
+                  <td>1</td>
+                  <td x="1,00038676808776">1,000</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+      <div ntype="modelfit" nodecaption="Model Fit" caption="Model Fit Summary">
+        <div>
+          <h5>Model Fit Summary</h5>
+        </div>
+        <div nodecaption="CMIN">
+          <h5>CMIN</h5>
+          <table>
+            <colgroup>
+              <col />
+              <col />
+              <col />
+              <col />
+              <col />
+              <col />
+            </colgroup>
+            <thead>
+              <tr align="right" RowID="">
+                <td align="left" class="B1">Model</td>
+                <td h="7904" class="B2">NPAR</td>
+                <td h="7901" class="B2">CMIN</td>
+                <td h="7902" class="B2">DF</td>
+                <td h="7903" class="B2">P</td>
+                <td h="7905" class="B2">CMIN/DF</td>
+              </tr>
+            </thead>
+            <tbody>
+              <tr align="right" RowID="">
+                <td align="left" class="B3">Default model</td>
+                <td h="7804">71</td>
+                <td h="7801" x="448,16362496008">448,164</td>
+                <td h="7802">394</td>
+                <td h="7803" x="0,0306690914639097">,031</td>
+                <td h="7805" x="1,1374711293403">1,137</td>
+              </tr>
+              <tr align="right" RowID="">
+                <td align="left" class="B3">Saturated model</td>
+                <td h="7804">465</td>
+                <td h="7801" x="0">,000</td>
+                <td h="7802">0</td>
+              </tr>
+              <tr align="right" RowID="">
+                <td align="left" class="B3">Independence model</td>
+                <td h="7804">30</td>
+                <td h="7801" x="4639,670464816">4639,670</td>
+                <td h="7802">435</td>
+                <td h="7803" x="0">,000</td>
+                <td h="7805" x="10,6659091145195">10,666</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div nodecaption="RMR, GFI">
+          <h5>RMR, GFI</h5>
+          <table>
+            <colgroup>
+              <col />
+              <col />
+              <col />
+              <col />
+              <col />
+            </colgroup>
+            <thead>
+              <tr align="right" RowID="">
+                <td align="left" class="B1">Model</td>
+                <td h="7907" class="B2">RMR</td>
+                <td h="7908" class="B2">GFI</td>
+                <td h="7909" class="B2">AGFI</td>
+                <td h="7910" class="B2">PGFI</td>
+              </tr>
+            </thead>
+            <tbody>
+              <tr align="right" RowID="">
+                <td align="left" class="B3">Default model</td>
+                <td h="7807" x="0,0939555958488416">,094</td>
+                <td h="7808" x="0,878714530763351">,879</td>
+                <td h="7809" x="0,856858519809538">,857</td>
+                <td h="7810" x="0,744545215313463">,745</td>
+              </tr>
+              <tr align="right" RowID="">
+                <td align="left" class="B3">Saturated model</td>
+                <td h="7807" x="0">,000</td>
+                <td h="7808" x="1">1,000</td>
+                <td />
+                <td />
+              </tr>
+              <tr align="right" RowID="">
+                <td align="left" class="B3">Independence model</td>
+                <td h="7807" x="0,727783544864868">,728</td>
+                <td h="7808" x="0,218770518025592">,219</td>
+                <td h="7809" x="0,164892622717012">,165</td>
+                <td h="7810" x="0,204656291056199">,205</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div nodecaption="Baseline Comparisons">
+          <h5>Baseline Comparisons</h5>
+          <table>
+            <colgroup>
+              <col />
+              <col />
+              <col />
+              <col />
+              <col />
+              <col />
+            </colgroup>
+            <thead>
+              <tr align="right" RowID="">
+                <td align="left" class="B1">Model</td>
+                <td h="7912" class="B2">NFI<br>Delta1</br></td>
+                <td h="7913" class="B2">RFI<br>rho1</br></td>
+                <td h="7914" class="B2">IFI<br>Delta2</br></td>
+                <td h="7915" class="B2">TLI<br>rho2</br></td>
+                <td h="7916" class="B2">CFI</td>
+              </tr>
+            </thead>
+            <tbody>
+              <tr align="right" RowID="">
+                <td align="left" class="B3">Default model</td>
+                <td h="7812" x="0,903406151717317">,903</td>
+                <td h="7813" x="0,893354507606683">,893</td>
+                <td h="7814" x="0,987242621534352">,987</td>
+                <td h="7815" x="0,985777734126032">,986</td>
+                <td h="7816" x="0,987118223553234">,987</td>
+              </tr>
+              <tr align="right" RowID="">
+                <td align="left" class="B3">Saturated model</td>
+                <td h="7812" x="1">1,000</td>
+                <td />
+                <td h="7814" x="1">1,000</td>
+                <td />
+                <td h="7816" x="1">1,000</td>
+              </tr>
+              <tr align="right" RowID="">
+                <td align="left" class="B3">Independence model</td>
+                <td h="7812" x="0">,000</td>
+                <td h="7813" x="0">,000</td>
+                <td h="7814" x="0">,000</td>
+                <td h="7815" x="0">,000</td>
+                <td h="7816" x="0">,000</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div nodecaption="Parsimony-Adjusted Measures">
+          <h5>Parsimony-Adjusted Measures</h5>
+          <table>
+            <colgroup>
+              <col />
+              <col />
+              <col />
+              <col />
+            </colgroup>
+            <thead>
+              <tr align="right" RowID="">
+                <td align="left" class="B1">Model</td>
+                <td h="7918" class="B2">PRATIO</td>
+                <td h="7919" class="B2">PNFI</td>
+                <td h="7920" class="B2">PCFI</td>
+              </tr>
+            </thead>
+            <tbody>
+              <tr align="right" RowID="">
+                <td align="left" class="B3">Default model</td>
+                <td h="7818" x="0,905747126436782">,906</td>
+                <td h="7819" x="0,818257525923271">,818</td>
+                <td h="7820" x="0,894079494436722">,894</td>
+              </tr>
+              <tr align="right" RowID="">
+                <td align="left" class="B3">Saturated model</td>
+                <td h="7818" x="0">,000</td>
+                <td h="7819" x="0">,000</td>
+                <td h="7820" x="0">,000</td>
+              </tr>
+              <tr align="right" RowID="">
+                <td align="left" class="B3">Independence model</td>
+                <td h="7818" x="1">1,000</td>
+                <td h="7819" x="0">,000</td>
+                <td h="7820" x="0">,000</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div nodecaption="NCP">
+          <h5>NCP</h5>
+          <table>
+            <colgroup>
+              <col />
+              <col />
+              <col />
+              <col />
+            </colgroup>
+            <thead>
+              <tr align="right" RowID="">
+                <td align="left" class="B1">Model</td>
+                <td h="7922" class="B2">NCP</td>
+                <td h="7923" class="B2">LO 90</td>
+                <td h="7924" class="B2">HI 90</td>
+              </tr>
+            </thead>
+            <tbody>
+              <tr align="right" RowID="">
+                <td align="left" class="B3">Default model</td>
+                <td h="7822" x="54,1636249600797">54,164</td>
+                <td h="7823" x="6,14948272705078">6,149</td>
+                <td h="7824" x="110,476524353027">110,477</td>
+              </tr>
+              <tr align="right" RowID="">
+                <td align="left" class="B3">Saturated model</td>
+                <td h="7822" x="0">,000</td>
+                <td h="7823" x="0">,000</td>
+                <td h="7824" x="0">,000</td>
+              </tr>
+              <tr align="right" RowID="">
+                <td align="left" class="B3">Independence model</td>
+                <td h="7822" x="4204,670464816">4204,670</td>
+                <td h="7823" x="3989,47138214111">3989,471</td>
+                <td h="7824" x="4427,16860198975">4427,169</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div nodecaption="FMIN">
+          <h5>FMIN</h5>
+          <table>
+            <colgroup>
+              <col />
+              <col />
+              <col />
+              <col />
+              <col />
+            </colgroup>
+            <thead>
+              <tr align="right" RowID="">
+                <td align="left" class="B1">Model</td>
+                <td h="7925" class="B2">FMIN</td>
+                <td h="7926" class="B2">F0</td>
+                <td h="7927" class="B2">LO 90</td>
+                <td h="7928" class="B2">HI 90</td>
+              </tr>
+            </thead>
+            <tbody>
+              <tr align="right" RowID="">
+                <td align="left" class="B3">Default model</td>
+                <td h="7825" x="2,25207851738734">2,252</td>
+                <td h="7826" x="0,272179019899898">,272</td>
+                <td h="7827" x="0,0309019232515115">,031</td>
+                <td h="7828" x="0,555158413834308">,555</td>
+              </tr>
+              <tr align="right" RowID="">
+                <td align="left" class="B3">Saturated model</td>
+                <td h="7825" x="0">,000</td>
+                <td h="7826" x="0">,000</td>
+                <td h="7827" x="0">,000</td>
+                <td h="7828" x="0">,000</td>
+              </tr>
+              <tr align="right" RowID="">
+                <td align="left" class="B3">Independence model</td>
+                <td h="7825" x="23,3149269588743">23,315</td>
+                <td h="7826" x="21,1289973106331">21,129</td>
+                <td h="7827" x="20,0475948851312">20,048</td>
+                <td h="7828" x="22,2470784019585">22,247</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div nodecaption="RMSEA">
+          <h5>RMSEA</h5>
+          <table>
+            <colgroup>
+              <col />
+              <col />
+              <col />
+              <col />
+              <col />
+            </colgroup>
+            <thead>
+              <tr align="right" RowID="">
+                <td align="left" class="B1">Model</td>
+                <td h="7929" class="B2">RMSEA</td>
+                <td h="7930" class="B2">LO 90</td>
+                <td h="7931" class="B2">HI 90</td>
+                <td h="7932" class="B2">PCLOSE</td>
+              </tr>
+            </thead>
+            <tbody>
+              <tr align="right" RowID="">
+                <td align="left" class="B3">Default model</td>
+                <td h="7829" x="0,0262832588386107">,026</td>
+                <td h="7830" x="0,00885614347716319">,009</td>
+                <td h="7831" x="0,0375370684416575">,038</td>
+                <td h="7832" x="0,999945448429931">1,000</td>
+              </tr>
+              <tr align="right" RowID="">
+                <td align="left" class="B3">Independence model</td>
+                <td h="7829" x="0,220391487155586">,220</td>
+                <td h="7830" x="0,214677490723388">,215</td>
+                <td h="7831" x="0,226147538058719">,226</td>
+                <td h="7832" x="2,49195777487499E-05">,000</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div nodecaption="AIC">
+          <h5>AIC</h5>
+          <table>
+            <colgroup>
+              <col />
+              <col />
+              <col />
+              <col />
+              <col />
+            </colgroup>
+            <thead>
+              <tr align="right" RowID="">
+                <td align="left" class="B1">Model</td>
+                <td h="7934" class="B2">AIC</td>
+                <td h="7935" class="B2">BCC</td>
+                <td h="7936" class="B2">BIC</td>
+                <td h="7937" class="B2">CAIC</td>
+              </tr>
+            </thead>
+            <tbody>
+              <tr align="right" RowID="">
+                <td align="left" class="B3">Default model</td>
+                <td h="7834" x="590,16362496008">590,164</td>
+                <td h="7835" x="616,366005912461">616,366</td>
+                <td h="7836" x="824,34415798499">824,344</td>
+                <td h="7837" x="895,34415798499">895,344</td>
+              </tr>
+              <tr align="right" RowID="">
+                <td align="left" class="B3">Saturated model</td>
+                <td h="7834" x="930">930,000</td>
+                <td h="7835" x="1101,60714285714">1101,607</td>
+                <td h="7836" x="2463,71757544484">2463,718</td>
+                <td h="7837" x="2928,71757544484">2928,718</td>
+              </tr>
+              <tr align="right" RowID="">
+                <td align="left" class="B3">Independence model</td>
+                <td h="7834" x="4699,670464816">4699,670</td>
+                <td h="7835" x="4710,74189338742">4710,742</td>
+                <td h="7836" x="4798,61998581244">4798,620</td>
+                <td h="7837" x="4828,61998581244">4828,620</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div nodecaption="ECVI">
+          <h5>ECVI</h5>
+          <table>
+            <colgroup>
+              <col />
+              <col />
+              <col />
+              <col />
+              <col />
+            </colgroup>
+            <thead>
+              <tr align="right" RowID="">
+                <td align="left" class="B1">Model</td>
+                <td h="7938" class="B2">ECVI</td>
+                <td h="7939" class="B2">LO 90</td>
+                <td h="7940" class="B2">HI 90</td>
+                <td h="7941" class="B2">MECVI</td>
+              </tr>
+            </thead>
+            <tbody>
+              <tr align="right" RowID="">
+                <td align="left" class="B3">Default model</td>
+                <td h="7838" x="2,96564635658331">2,966</td>
+                <td h="7839" x="2,72436925993493">2,724</td>
+                <td h="7840" x="3,24862575051773">3,249</td>
+                <td h="7841" x="3,09731661262543">3,097</td>
+              </tr>
+              <tr align="right" RowID="">
+                <td align="left" class="B3">Saturated model</td>
+                <td h="7838" x="4,67336683417085">4,673</td>
+                <td h="7839" x="4,67336683417085">4,673</td>
+                <td h="7840" x="4,67336683417085">4,673</td>
+                <td h="7841" x="5,53571428571429">5,536</td>
+              </tr>
+              <tr align="right" RowID="">
+                <td align="left" class="B3">Independence model</td>
+                <td h="7838" x="23,6164344965628">23,616</td>
+                <td h="7839" x="22,5350320710609">22,535</td>
+                <td h="7840" x="24,7345155878882">24,735</td>
+                <td h="7841" x="23,6720698160172">23,672</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div nodecaption="HOELTER">
+          <h5>HOELTER</h5>
+          <table>
+            <colgroup>
+              <col />
+              <col />
+              <col />
+            </colgroup>
+            <thead>
+              <tr align="right" RowID="">
+                <td align="left" class="B1">Model</td>
+                <td h="7943" class="B2">HOELTER<br>.05</br></td>
+                <td h="7944" class="B2">HOELTER<br>.01</br></td>
+              </tr>
+            </thead>
+            <tbody>
+              <tr align="right" RowID="">
+                <td align="left" class="B3">Default model</td>
+                <td h="7843">196</td>
+                <td h="7844">206</td>
+              </tr>
+              <tr align="right" RowID="">
+                <td align="left" class="B3">Independence model</td>
+                <td h="7843">21</td>
+                <td h="7844">22</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div nodecaption="Execution Time" ntype="executiontime">
+        <h5 h="884">Execution time summary</h5>
+        <table class="PLAINTABLE">
+          <colgroup>
+            <col />
+            <col />
+          </colgroup>
+          <tbody>
+            <tr align="right" RowID="">
+              <td align="left">Minimization:</td>
+              <td x="0,0570000000006985">,057</td>
+            </tr>
+            <tr align="right" RowID="">
+              <td align="left">Miscellaneous:</td>
+              <td x="2,70100000000093">2,701</td>
+            </tr>
+            <tr align="right" RowID="">
+              <td align="left">Bootstrap:</td>
+              <td x="0">,000</td>
+            </tr>
+            <tr align="right" RowID="">
+              <td align="left">Total:</td>
+              <td x="2,75800000000163">2,758</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <span vlc="variablelabels">
+        <span vlc="groupvariablelabels" groupname="Group number 1">
+          <varlab vname="OTR" vlabel="Online&#xD;&#xA;Trust" />
+          <varlab vname="PSR" vlabel="Perceived&#xD;&#xA;Security" />
+          <varlab vname="BIMG" vlabel="Brand&#xD;&#xA;Image" />
+          <varlab vname="ESDQ" vlabel="E-Service&#xD;&#xA;Quality" />
+          <varlab vname="PINT" vlabel="Purchase&#xD;&#xA;Intention" />
+          <varlab vname="CSAT" vlabel="Customer&#xD;&#xA;Satisfaction" />
+        </span>
+      </span>
+    </div>
+  </body>
+</html>
