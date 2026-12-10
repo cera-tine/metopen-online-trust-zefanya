@@ -210,3 +210,14 @@ python audit_bias.py         # cek straight-lining / bias demografi
 - `Interpretasi_PLSSEM_Zefanya_v2.docx` adalah versi PLS yang dipakai (ada gambar model). Versi tanpa `_v2` lebih awal.
 - Angka AMOS/PLS sedikit beda (ML vs PLS) — normal; arah & signifikansi konsisten.
 - Jangan mengarang sitasi/referensi. DOI di `DAFTAR_REFERENSI.md` sudah diverifikasi via Crossref.
+
+---
+
+## Mini paper (draf)
+
+- Naskah: `Mini_Paper_Zefanya_OnlineTrust.docx` - struktur IMRaD (Abstrak/Abstract, BAB I-V, Daftar Pustaka, Lampiran).
+- Format: A4, Times New Roman 12, spasi 1,5, margin kiri/atas 4 cm, kanan/bawah 3 cm, nomor halaman di bawah tengah.
+- Bangun ulang: `python tools/build_minipaper.py`. Gambar kerangka pemikiran dibuat dengan `python tools/make_figures.py`.
+- Tangkapan layar AMOS: simpan sebagai `figures/lampiran_amos.png` lalu jalankan ulang skrip (sekarang masih placeholder).
+- Tangkapan layar PLS: `figures/lampiran_smartpls.png`; jika tidak ada, dipakai `pls_output/model_smartpls.png`.
+- Tabel 2.1 memuat 10 studi 2021-2025; total 18 referensi, seluruh DOI sudah diverifikasi via Crossref.

@@ -1,10 +1,12 @@
 # -*- coding: utf-8 -*-
 """Validasi psikometrik + bootstrapping untuk cek signifikansi hipotesis."""
+import os
 import numpy as np
 import pandas as pd
 from scipy import stats
 
-CSV = r"C:\Users\Hype GLK\Documents\Metopen_Zefanya_OnlineTrust\data\Data_Responden_OnlineTrust.csv"
+CSV = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                   "data", "Data_Responden_OnlineTrust.csv")
 
 BLOCKS = {k: [f"{k.lower()}{i}" for i in range(1, 6)]
           for k in ["OTR", "ESDQ", "PSR", "CSAT", "BIMG", "PINT"]}

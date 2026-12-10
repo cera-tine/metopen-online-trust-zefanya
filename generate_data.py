@@ -35,7 +35,7 @@ import pandas as pd
 
 SEED = 20261208
 N = 200
-OUT_DIR = r"C:\Users\Hype GLK\Documents\Metopen_Zefanya_OnlineTrust"
+OUT_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(OUT_DIR, "data")
 
 # --------------------------------------------------------------------------- #

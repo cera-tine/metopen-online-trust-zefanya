@@ -1,10 +1,12 @@
 # -*- coding: utf-8 -*-
 """Audit bias pada dataset responden."""
+import os
 import pandas as pd
 import numpy as np
 from scipy import stats
 
-df = pd.read_csv(r"C:\Users\Hype GLK\Documents\Metopen_Zefanya_OnlineTrust\data\Data_Responden_OnlineTrust.csv", sep=";")
+df = pd.read_csv(os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                              "data", "Data_Responden_OnlineTrust.csv"), sep=";")
 DEMO = ["Resp", "Gender", "Age", "Education", "Income", "Platform", "Freq", "Spend"]
 IND = [c for c in df.columns if c not in DEMO]
 X = df[IND]
